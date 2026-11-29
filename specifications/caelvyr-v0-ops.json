@@ -1,0 +1,757 @@
+[
+ {
+  "mnemonic": "nop",
+  "opcode": "0x00",
+  "format": "none",
+  "operands": [],
+  "immediate": false
+ },
+ {
+  "mnemonic": "halt",
+  "opcode": "0x01",
+  "format": "none",
+  "operands": [],
+  "immediate": false
+ },
+ {
+  "mnemonic": "ecall",
+  "opcode": "0x02",
+  "format": "none",
+  "operands": [],
+  "immediate": false
+ },
+ {
+  "mnemonic": "li",
+  "opcode": "0x10",
+  "format": "ri",
+  "operands": [
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "ins32",
+  "opcode": "0x11",
+  "format": "rik",
+  "operands": [
+   "aux",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "add",
+  "opcode": "0x20",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "sub",
+  "opcode": "0x21",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "mul",
+  "opcode": "0x22",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "mulhu",
+  "opcode": "0x23",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "divu",
+  "opcode": "0x24",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "remu",
+  "opcode": "0x25",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "divs",
+  "opcode": "0x26",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "rems",
+  "opcode": "0x27",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "and",
+  "opcode": "0x28",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "or",
+  "opcode": "0x29",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "xor",
+  "opcode": "0x2A",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "shl",
+  "opcode": "0x2B",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "shr",
+  "opcode": "0x2C",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "sar",
+  "opcode": "0x2D",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "rol",
+  "opcode": "0x2E",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "ror",
+  "opcode": "0x2F",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "slt",
+  "opcode": "0x30",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "sltu",
+  "opcode": "0x31",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "not",
+  "opcode": "0x38",
+  "format": "rr",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "neg",
+  "opcode": "0x39",
+  "format": "rr",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "addi",
+  "opcode": "0x40",
+  "format": "rri",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "andi",
+  "opcode": "0x41",
+  "format": "rri",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "ori",
+  "opcode": "0x42",
+  "format": "rri",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "xori",
+  "opcode": "0x43",
+  "format": "rri",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "shli",
+  "opcode": "0x44",
+  "format": "rri",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "shri",
+  "opcode": "0x45",
+  "format": "rri",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "sari",
+  "opcode": "0x46",
+  "format": "rri",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "slti",
+  "opcode": "0x47",
+  "format": "rri",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "sltiu",
+  "opcode": "0x48",
+  "format": "rri",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "padd",
+  "opcode": "0x50",
+  "format": "lrrr",
+  "operands": [
+   "aux",
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "psub",
+  "opcode": "0x51",
+  "format": "lrrr",
+  "operands": [
+   "aux",
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "pmul",
+  "opcode": "0x52",
+  "format": "lrrr",
+  "operands": [
+   "aux",
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "pminu",
+  "opcode": "0x53",
+  "format": "lrrr",
+  "operands": [
+   "aux",
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "pmaxu",
+  "opcode": "0x54",
+  "format": "lrrr",
+  "operands": [
+   "aux",
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "pceq",
+  "opcode": "0x55",
+  "format": "lrrr",
+  "operands": [
+   "aux",
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "pcltu",
+  "opcode": "0x56",
+  "format": "lrrr",
+  "operands": [
+   "aux",
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "pshli",
+  "opcode": "0x57",
+  "format": "lrri",
+  "operands": [
+   "aux",
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "pshri",
+  "opcode": "0x58",
+  "format": "lrri",
+  "operands": [
+   "aux",
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "fhi",
+  "opcode": "0x60",
+  "format": "rr",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "flo",
+  "opcode": "0x61",
+  "format": "rr",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "fpair",
+  "opcode": "0x62",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "fswap",
+  "opcode": "0x63",
+  "format": "rr",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "wmul",
+  "opcode": "0x64",
+  "format": "rrr",
+  "operands": [
+   "ra",
+   "rb",
+   "rd"
+  ],
+  "immediate": false
+ },
+ {
+  "mnemonic": "ld8",
+  "opcode": "0x70",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "ld16",
+  "opcode": "0x71",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "ld32",
+  "opcode": "0x72",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "ld64",
+  "opcode": "0x73",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "ld128",
+  "opcode": "0x74",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "ld256",
+  "opcode": "0x75",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "lds8",
+  "opcode": "0x76",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "lds16",
+  "opcode": "0x77",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "lds32",
+  "opcode": "0x78",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "lds64",
+  "opcode": "0x79",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "lds128",
+  "opcode": "0x7A",
+  "format": "load",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "st8",
+  "opcode": "0x80",
+  "format": "store",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "st16",
+  "opcode": "0x81",
+  "format": "store",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "st32",
+  "opcode": "0x82",
+  "format": "store",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "st64",
+  "opcode": "0x83",
+  "format": "store",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "st128",
+  "opcode": "0x84",
+  "format": "store",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "st256",
+  "opcode": "0x85",
+  "format": "store",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "beq",
+  "opcode": "0x90",
+  "format": "branch",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "bne",
+  "opcode": "0x91",
+  "format": "branch",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "blt",
+  "opcode": "0x92",
+  "format": "branch",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "bge",
+  "opcode": "0x93",
+  "format": "branch",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "bltu",
+  "opcode": "0x94",
+  "format": "branch",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "bgeu",
+  "opcode": "0x95",
+  "format": "branch",
+  "operands": [
+   "ra",
+   "rb"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "jal",
+  "opcode": "0x98",
+  "format": "jal",
+  "operands": [
+   "rd"
+  ],
+  "immediate": true
+ },
+ {
+  "mnemonic": "jalr",
+  "opcode": "0x99",
+  "format": "rri",
+  "operands": [
+   "ra",
+   "rd"
+  ],
+  "immediate": true
+ }
+]

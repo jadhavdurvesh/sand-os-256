@@ -1,11 +1,11 @@
 # 13 — Emulator design
 
-**Status:** Planned; not implemented  
+**Status:** Implemented for profile 0 (`latticefire/`); see [23](23-profile-0-specification.md)  
 **Emulator codename:** Latticefire
 
 ## Purpose
 
-Latticefire will be the executable reference for Caelvyr. Correctness, observability, and reproducibility matter more than speed.
+Latticefire is the executable reference for Caelvyr. Correctness, observability, and reproducibility matter more than speed.
 
 ## Components
 
@@ -37,3 +37,7 @@ Do not depend on host integer overflow. A portable multi-limb representation can
 ## Trace
 
 Each trace event should record instruction location, bytes, decoded operation, source values, destination values, memory effects, state changes, and exceptions.
+
+## Implementation note
+
+The reference is written in Python. Wide arithmetic is implemented twice: with explicit masking of host integers (used by the machine) and with four 64-bit limbs and explicit carry and borrow (used only to cross-check it). The image parser, privilege model, interrupt engine and conformance-test runner are not implemented; the trace records the program counter, operation, destination and store of each retired instruction.

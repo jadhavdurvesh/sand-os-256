@@ -1,0 +1,9 @@
+; Widening multiply: the low 128-bit fields of two Aru multiply into a full 256-bit product, with no overflow.
+.text
+_start:
+  li a5, 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+  wmul a6, a5, a5
+  li a3, 2
+  mv a4, a6
+  ecall
+  halt

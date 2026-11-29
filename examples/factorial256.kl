@@ -1,0 +1,16 @@
+; 57! (the largest factorial below 2^256), printed in decimal.
+.text
+_start:
+  li a5, 1
+  li a6, 2
+  li a7, 58
+loop:
+  beq a6, a7, done
+  mul a5, a5, a6
+  addi a6, a6, 1
+  j loop
+done:
+  li a3, 2
+  mv a4, a5
+  ecall
+  halt
