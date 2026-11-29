@@ -1,0 +1,13 @@
+; Paired-field arithmetic: four 64-bit lanes added independently, then the same operands added as one 256-bit scalar.
+.text
+_start:
+  li a5, 0xFFFFFFFFFFFFFFFF0000000000000001FFFFFFFFFFFFFFFF0000000000000002
+  li a6, 0x0000000000000001000000000000000200000000000000010000000000000003
+  padd.64 a7, a5, a6
+  add a8, a5, a6
+  li a3, 2
+  mv a4, a7
+  ecall
+  mv a4, a8
+  ecall
+  halt
