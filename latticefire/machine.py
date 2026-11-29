@@ -48,6 +48,7 @@ class Aruvane:
 class Memory:
     def __init__(self, size):
         self.size, self.ram, self.regions = size, bytearray(size), []
+        self.rbytes = self.wbytes = 0          # data traffic (instruction fetch excluded)
 
     def map(self, base, length, perms):
         self.regions.append((base, base + length, perms))
@@ -66,10 +67,13 @@ class Memory:
 
     def read(self, addr, n, pc, perm="r"):
         self.check(addr, n, perm, pc)
+        if perm == "r":
+            self.rbytes += n
         return int.from_bytes(self.ram[addr:addr + n], "little")
 
     def write(self, addr, n, value, pc):
         self.check(addr, n, "w", pc)
+        self.wbytes += n
         self.ram[addr:addr + n] = (value & ((1 << 8 * n) - 1)).to_bytes(n, "little")
 
 
@@ -139,6 +143,7 @@ class Machine:
     def __init__(self, ram=1 << 20, trace=False):
         self.mem, self.reg = Memory(ram), Aruvane()
         self.pc, self.count, self.opcount = TEXT_BASE, 0, Counter()
+        self.written = set()                   # distinct destination registers (a0 excluded), for state-footprint measurements
         self.halted, self.stop_reason, self.fault, self.exit_code, self.output = False, None, None, None, []
         self.trace = [] if trace else None
 
@@ -233,6 +238,8 @@ class Machine:
             self.mem.write(*store[:2], store[2], pc)
         if wr is not None:
             R[wr] = val
+            if wr:
+                self.written.add(wr)
         if self.trace is not None:
             self.trace.append({"pc": pc, "op": name, "rd": wr, "val": val if wr is not None else None, "store": store})
         self.pc, self.count = npc, self.count + 1

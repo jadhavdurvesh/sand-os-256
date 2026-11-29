@@ -41,13 +41,14 @@ The shared [SAND Numerical Systems Research (SNSR)](docs/22-sand-numerical-syste
 ## Quick start
 
 ```bash
-python3 -m unittest discover -s tests -t .          # 56 tests
+python3 -m unittest discover -s tests -t .          # 63 tests
 python3 -m latticefire run examples/fib256.kl       # F(370), the largest Fibonacci number that fits 256 bits
 python3 -m latticefire run examples/pairs.kl        # four 64-bit lanes added independently vs one 256-bit add
 python3 -m latticefire opcodes                      # the generated opcode table
+python3 -m bench.run --check                        # kernels vs a 64-bit baseline: instruction counts, verified against Python
 ```
 
-Profile 0 in one paragraph: 32 Aru of 256 bits, each a pair of 128-bit fields; a fixed 64-bit Keth; lane operations at 128, 64 and 32 bits in which no carry crosses a lane boundary; a widening 128×128→256 multiply; 48-bit virtual addresses; precise faults. Full rules: [docs/23](docs/23-profile-0-specification.md).
+Profile 0 in one paragraph: 32 Aru of 256 bits, each a pair of 128-bit fields; a fixed 64-bit Keth; lane operations at 128, 64 and 32 bits in which no carry crosses a lane boundary; a widening 128×128→256 multiply; 48-bit virtual addresses; precise faults. Full rules: [docs/23](docs/23-profile-0-specification.md). Measured instruction counts against a 64-bit baseline, with their limits: [docs/24](docs/24-evaluation-profile-0.md).
 
 ## Documentation
 
@@ -64,11 +65,12 @@ The [docs directory](docs/) contains the architecture specification roadmap, inc
 ├── specifications/     Machine-readable ISA definitions (generated opcode table)
 ├── latticefire/        Reference emulator (profile 0)
 ├── veyrforge/          Assembler and disassembler
+├── bench/              Kernels, a 64-bit baseline interpreter, and the benchmark runner
 ├── examples/           Kethline programs (Fibonacci, factorial, paired lanes, widening multiply)
 ├── compiler/           Compiler backend (future)
 ├── bootloader/         Virtual platform loader (future)
 ├── kernel/             Orrenfold (future)
-└── tests/              Unit, round-trip and fuzz tests (56)
+└── tests/              Unit, round-trip, fuzz and benchmark tests (63)
 ```
 
 Implementation directories will be created when meaningful code is ready rather than filled with empty placeholders.
