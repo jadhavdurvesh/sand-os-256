@@ -1,0 +1,431 @@
+{
+ "bigadd-1024": {
+  "a256": {
+   "instructions": 58,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 8,
+    "addi": 16,
+    "bne": 4,
+    "halt": 1,
+    "ld256": 8,
+    "li": 5,
+    "or": 4,
+    "sltu": 8,
+    "st256": 4
+   },
+   "read_bytes": 256,
+   "regs_written": 10,
+   "static": 19,
+   "wmul": 0,
+   "write_bytes": 128
+  },
+  "b64": {
+   "instructions": 214,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 32,
+    "addi": 64,
+    "bne": 16,
+    "halt": 1,
+    "ld64": 32,
+    "li": 5,
+    "or": 16,
+    "sltu": 32,
+    "st64": 16
+   },
+   "read_bytes": 256,
+   "regs_written": 10,
+   "static": 19,
+   "wmul": 0,
+   "write_bytes": 128
+  }
+ },
+ "bigadd-2048": {
+  "a256": {
+   "instructions": 110,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 16,
+    "addi": 32,
+    "bne": 8,
+    "halt": 1,
+    "ld256": 16,
+    "li": 5,
+    "or": 8,
+    "sltu": 16,
+    "st256": 8
+   },
+   "read_bytes": 512,
+   "regs_written": 10,
+   "static": 19,
+   "wmul": 0,
+   "write_bytes": 256
+  },
+  "b64": {
+   "instructions": 422,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 64,
+    "addi": 128,
+    "bne": 32,
+    "halt": 1,
+    "ld64": 64,
+    "li": 5,
+    "or": 32,
+    "sltu": 64,
+    "st64": 32
+   },
+   "read_bytes": 512,
+   "regs_written": 10,
+   "static": 19,
+   "wmul": 0,
+   "write_bytes": 256
+  }
+ },
+ "bigadd-512": {
+  "a256": {
+   "instructions": 32,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 4,
+    "addi": 8,
+    "bne": 2,
+    "halt": 1,
+    "ld256": 4,
+    "li": 5,
+    "or": 2,
+    "sltu": 4,
+    "st256": 2
+   },
+   "read_bytes": 128,
+   "regs_written": 10,
+   "static": 19,
+   "wmul": 0,
+   "write_bytes": 64
+  },
+  "b64": {
+   "instructions": 110,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 16,
+    "addi": 32,
+    "bne": 8,
+    "halt": 1,
+    "ld64": 16,
+    "li": 5,
+    "or": 8,
+    "sltu": 16,
+    "st64": 8
+   },
+   "read_bytes": 128,
+   "regs_written": 10,
+   "static": 19,
+   "wmul": 0,
+   "write_bytes": 64
+  }
+ },
+ "bigmul-1024": {
+  "a256": {
+   "instructions": 285,
+   "mul": 16,
+   "mulhu": 16,
+   "opcount": {
+    "add": 64,
+    "addi": 68,
+    "bne": 20,
+    "halt": 1,
+    "ld256": 36,
+    "li": 12,
+    "mul": 16,
+    "mulhu": 16,
+    "sltu": 32,
+    "st256": 20
+   },
+   "read_bytes": 1152,
+   "regs_written": 15,
+   "static": 30,
+   "wmul": 0,
+   "write_bytes": 640
+  },
+  "b64": {
+   "instructions": 4005,
+   "mul": 256,
+   "mulhu": 256,
+   "opcount": {
+    "add": 1024,
+    "addi": 848,
+    "bne": 272,
+    "halt": 1,
+    "ld64": 528,
+    "li": 36,
+    "mul": 256,
+    "mulhu": 256,
+    "sltu": 512,
+    "st64": 272
+   },
+   "read_bytes": 4224,
+   "regs_written": 15,
+   "static": 30,
+   "wmul": 0,
+   "write_bytes": 2176
+  },
+  "w128": {
+   "instructions": 853,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 128,
+    "addi": 232,
+    "bne": 72,
+    "fhi": 64,
+    "flo": 64,
+    "halt": 1,
+    "ld128": 136,
+    "li": 20,
+    "st128": 72,
+    "wmul": 64
+   },
+   "read_bytes": 2176,
+   "regs_written": 13,
+   "static": 27,
+   "wmul": 64,
+   "write_bytes": 1152
+  }
+ },
+ "bigmul-2048": {
+  "a256": {
+   "instructions": 1045,
+   "mul": 64,
+   "mulhu": 64,
+   "opcount": {
+    "add": 256,
+    "addi": 232,
+    "bne": 72,
+    "halt": 1,
+    "ld256": 136,
+    "li": 20,
+    "mul": 64,
+    "mulhu": 64,
+    "sltu": 128,
+    "st256": 72
+   },
+   "read_bytes": 4352,
+   "regs_written": 15,
+   "static": 30,
+   "wmul": 0,
+   "write_bytes": 2304
+  },
+  "b64": {
+   "instructions": 15685,
+   "mul": 1024,
+   "mulhu": 1024,
+   "opcount": {
+    "add": 4096,
+    "addi": 3232,
+    "bne": 1056,
+    "halt": 1,
+    "ld64": 2080,
+    "li": 68,
+    "mul": 1024,
+    "mulhu": 1024,
+    "sltu": 2048,
+    "st64": 1056
+   },
+   "read_bytes": 16640,
+   "regs_written": 15,
+   "static": 30,
+   "wmul": 0,
+   "write_bytes": 8448
+  },
+  "w128": {
+   "instructions": 3237,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 512,
+    "addi": 848,
+    "bne": 272,
+    "fhi": 256,
+    "flo": 256,
+    "halt": 1,
+    "ld128": 528,
+    "li": 36,
+    "st128": 272,
+    "wmul": 256
+   },
+   "read_bytes": 8448,
+   "regs_written": 13,
+   "static": 27,
+   "wmul": 256,
+   "write_bytes": 4352
+  }
+ },
+ "bigmul-512": {
+  "a256": {
+   "instructions": 85,
+   "mul": 4,
+   "mulhu": 4,
+   "opcount": {
+    "add": 16,
+    "addi": 22,
+    "bne": 6,
+    "halt": 1,
+    "ld256": 10,
+    "li": 8,
+    "mul": 4,
+    "mulhu": 4,
+    "sltu": 8,
+    "st256": 6
+   },
+   "read_bytes": 320,
+   "regs_written": 15,
+   "static": 30,
+   "wmul": 0,
+   "write_bytes": 192
+  },
+  "b64": {
+   "instructions": 1045,
+   "mul": 64,
+   "mulhu": 64,
+   "opcount": {
+    "add": 256,
+    "addi": 232,
+    "bne": 72,
+    "halt": 1,
+    "ld64": 136,
+    "li": 20,
+    "mul": 64,
+    "mulhu": 64,
+    "sltu": 128,
+    "st64": 72
+   },
+   "read_bytes": 1088,
+   "regs_written": 15,
+   "static": 30,
+   "wmul": 0,
+   "write_bytes": 576
+  },
+  "w128": {
+   "instructions": 237,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 32,
+    "addi": 68,
+    "bne": 20,
+    "fhi": 16,
+    "flo": 16,
+    "halt": 1,
+    "ld128": 36,
+    "li": 12,
+    "st128": 20,
+    "wmul": 16
+   },
+   "read_bytes": 576,
+   "regs_written": 13,
+   "static": 27,
+   "wmul": 16,
+   "write_bytes": 320
+  }
+ },
+ "modadd-256-x1000": {
+  "a256": {
+   "instructions": 10007,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 1000,
+    "addi": 1000,
+    "and": 1000,
+    "bne": 1000,
+    "halt": 1,
+    "ld256": 3,
+    "li": 2,
+    "neg": 1000,
+    "or": 1000,
+    "sltu": 2000,
+    "st256": 1,
+    "sub": 1000,
+    "xori": 1000
+   },
+   "read_bytes": 96,
+   "regs_written": 9,
+   "static": 17,
+   "wmul": 0,
+   "write_bytes": 32
+  },
+  "b64": {
+   "instructions": 52019,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 7000,
+    "addi": 2000,
+    "and": 4000,
+    "bne": 1000,
+    "halt": 1,
+    "ld64": 12,
+    "li": 2,
+    "neg": 1000,
+    "or": 7000,
+    "sltu": 14000,
+    "st64": 4,
+    "sub": 7000,
+    "xor": 8000,
+    "xori": 1000
+   },
+   "read_bytes": 96,
+   "regs_written": 29,
+   "static": 71,
+   "wmul": 0,
+   "write_bytes": 32
+  }
+ },
+ "vecadd-u64-1024": {
+  "a256": {
+   "instructions": 2309,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "addi": 1024,
+    "bne": 256,
+    "halt": 1,
+    "ld256": 512,
+    "li": 4,
+    "padd": 256,
+    "st256": 256
+   },
+   "read_bytes": 16384,
+   "regs_written": 6,
+   "static": 14,
+   "wmul": 0,
+   "write_bytes": 8192
+  },
+  "b64": {
+   "instructions": 9221,
+   "mul": 0,
+   "mulhu": 0,
+   "opcount": {
+    "add": 1024,
+    "addi": 4096,
+    "bne": 1024,
+    "halt": 1,
+    "ld64": 2048,
+    "li": 4,
+    "st64": 1024
+   },
+   "read_bytes": 16384,
+   "regs_written": 6,
+   "static": 14,
+   "wmul": 0,
+   "write_bytes": 8192
+  }
+ }
+}
